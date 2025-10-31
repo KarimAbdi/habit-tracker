@@ -1,0 +1,5 @@
+{
+  "name": "Habit Tracker",
+  "description": "A modern and motivational habit tracker application powered by the Gemini API to provide daily encouragement and insights. Track your progress, build streaks, and stay inspired on your journey to self-improvement.",
+  "requestFramePermissions": []
+}
